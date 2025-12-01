@@ -1,0 +1,11 @@
+# Ignorar la carpeta de exportaciones
+data/exports/
+
+# Ignorar archivos con extensión .pkl
+*.pkl
+
+# Ignorar el entorno virtual
+.venv
+
+
+/Proyectos/
