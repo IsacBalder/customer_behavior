@@ -402,9 +402,9 @@ Este es un proyecto personal con fines educativos y de portafolio. Si tienes sug
 ## Autor
 
 **[Balderas Sanchez Isac Alejandro]**
-- LinkedIn: [tu-perfil](https://www.linkedin.com/in/balderas-sanchez-isac-alejandro-a8a978373/)
-- GitHub: [tu-usuario](https://github.com/IsacBalder)
-- Email: isac.balderas10172gmail.com
+- LinkedIn: [Isac Alejandro Balderas Sanchez](https://www.linkedin.com/in/balderas-sanchez-isac-alejandro-a8a978373/)
+- GitHub: [IsacBalder](https://github.com/IsacBalder)
+- Email: isac.balderas1017@gmail.com
 
 
 **Si este proyecto te fue útil, considera darle una estrella en GitHub!**
